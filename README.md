@@ -45,7 +45,7 @@ A modern, production-ready monorepo setup for building full-stack applications w
 
    ```bash
    git clone <your-repo-url>
-   cd  -ai
+   cd <repo-name>
    ```
 
 2. **Install dependencies**
