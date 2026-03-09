@@ -12,6 +12,7 @@ A modern, production-ready monorepo setup for building full-stack applications w
 ## 📚 Packages
 
 * **`@repo/ui`** – Shared shadcn/ui components
+* **`@repo/agent`** – Shared agent framework (in dev)
 * **`@repo/eslint-config`** – Shared ESLint configuration
 * **`@repo/ts-config`** – Shared TypeScript configuration
 * **`@repo/vitest-config`** – Shared Vitest configuration
